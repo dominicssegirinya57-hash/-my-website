@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions — Matorich Junior School</title>
+    <link rel="stylesheet" href="assets/css/stylesheet.css">
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <div class="logo">
+                 <img src="assets\img\capture2.PNG.jpg" alt="Matorich Junior School Logo" class="logo-image">
+                <div>
+                    <h1>Matorich</h1>
+                    <p>Junior School</p>
+                </div>
+            </div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about_us.html">About</a>
+                <a href="academics.html">Academics</a>
+                <a href="admission.html" class="active">Admissions</a>
+                <a href="contact_us.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">Admissions</span>
+                    <h2>Start your child’s learning journey with Matorich</h2>
+                    <p>Complete the enrollment form below to join our welcoming school community. We make admissions simple and supportive.</p>
+                    <div class="hero-actions">
+                        <a href="#enroll-form" class="btn btn-primary">Apply Now</a>
+                        <a href="#requirements" class="btn btn-secondary">Learn Requirements</a>
+                    </div>
+                </div>
+                <div class="hero-panel">
+                    <div class="panel-card">
+                        <h3>Open for early learners</h3>
+                        <p>We welcome children aged 3 to 10 with a learning program built for curiosity, kindness, and strong academic habits.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="welcome" id="requirements">
+            <div class="container">
+                <h2>Admission requirements</h2>
+                <p>Prepare the following documents before submitting your application. This helps us process enrollment quickly and accurately.</p>
+                <div class="welcome-cards">
+                    <div class="card">
+                        <h3>Student details</h3>
+                        <p>Full name, date of birth, preferred grade, and parent/guardian contact information.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Supporting documents</h3>
+                        <p>Birth certificate, health records, and any previous school records, if available.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Passport photo</h3>
+                        <p>Upload a recent passport-style photo of the student with a clear face and plain background.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="welcome" id="enroll-form">
+            <div class="container">
+                <h2>Enrollment form</h2>
+                <p>Fill in the details below and attach a passport photo so we can begin your child’s admissions process.</p>
+                <div class="panel-card" style="margin-top: 1.5rem;">
+                    <form>
+                        <div style="display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 1rem;">
+                            <input type="text" placeholder="Child's full name" style="padding: 1rem; border-radius: 1rem; border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(255,255,255,0.04); color: var(--text); outline: none;" />
+                            <input type="date" placeholder="Date of birth" style="padding: 1rem; border-radius: 1rem; border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(255,255,255,0.04); color: var(--text); outline: none;" />
+                        </div>
+                        <div style="display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 1rem;">
+                            <input type="text" placeholder="Parent/Guardian name" style="padding: 1rem; border-radius: 1rem; border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(255,255,255,0.04); color: var(--text); outline: none;" />
+                            <input type="tel" placeholder="Phone number" style="padding: 1rem; border-radius: 1rem; border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(255,255,255,0.04); color: var(--text); outline: none;" />
+                        </div>
+                        <input type="email" placeholder="Email address" style="width: 100%; padding: 1rem; border-radius: 1rem; border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(255,255,255,0.04); color: var(--text); outline: none; margin-bottom: 1rem;" />
+                        <input type="text" placeholder="Preferred grade/class" style="width: 100%; padding: 1rem; border-radius: 1rem; border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(255,255,255,0.04); color: var(--text); outline: none; margin-bottom: 1rem;" />
+                        <textarea rows="5" placeholder="Additional notes or questions" style="width: 100%; padding: 1rem; border-radius: 1rem; border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(255,255,255,0.04); color: var(--text); outline: none; margin-bottom: 1rem;"></textarea>
+                        <label style="display: block; margin-bottom: 1rem; font-weight: 700; color: var(--text);">Upload passport photo</label>
+                        <input type="file" accept="image/*" style="width: 100%; padding: 1rem 0.75rem; border-radius: 1rem; border: 1px solid rgba(148, 163, 184, 0.2); background: rgba(255,255,255,0.04); color: var(--text); margin-bottom: 1.5rem;" />
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Application</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="welcome">
+            <div class="container">
+                <h2>Next steps</h2>
+                <p>After submission, our admissions team will contact you to confirm the application, schedule a visit, and discuss enrollment details.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Matorich Junior School. All rights reserved.<br>Developed by Dominic Ssegirinya</p>
+        </div>
+    </footer>
+</body>
+</html>
